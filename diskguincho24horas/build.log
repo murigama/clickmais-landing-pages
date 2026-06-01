@@ -1,0 +1,59 @@
+
+> parcel-vanilla-starter@0.0.0 build /Users/murilogama/development/landing-pages/diskguincho24horas
+> parcel build
+
+Opening `/dev/tty` failed (6): Device not configured
+DOMException [DataCloneError]: function fn(...args) {
+    return new Promise((resolve, reject) => {
+      ArrayPrototypePush(args, (err, ...va...<omitted>... } could not be cloned.
+    at new DOMException (node:internal/per_context/domexception:76:18)
+    at Worker.postMessage (node:internal/worker:445:5)
+    at ThreadsWorker.send (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/threads/ThreadsWorker.js:58:17)
+    at Worker.send (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:130:17)
+    at Worker.call (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:147:12)
+    at /Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:119:12
+    at new Promise (<anonymous>)
+    at Worker.sendSharedReference (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:118:12)
+    at /Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:109:20
+    at Array.map (<anonymous>)
+DOMException [DataCloneError]: function fn(...args) {
+    return new Promise((resolve, reject) => {
+      ArrayPrototypePush(args, (err, ...va...<omitted>... } could not be cloned.
+    at new DOMException (node:internal/per_context/domexception:76:18)
+    at Worker.postMessage (node:internal/worker:445:5)
+    at ThreadsWorker.send (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/threads/ThreadsWorker.js:58:17)
+    at Worker.send (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:130:17)
+    at Worker.call (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:147:12)
+    at /Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:119:12
+    at new Promise (<anonymous>)
+    at Worker.sendSharedReference (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:118:12)
+    at /Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:109:20
+    at Array.map (<anonymous>)
+DOMException [DataCloneError]: function fn(...args) {
+    return new Promise((resolve, reject) => {
+      ArrayPrototypePush(args, (err, ...va...<omitted>... } could not be cloned.
+    at new DOMException (node:internal/per_context/domexception:76:18)
+    at Worker.postMessage (node:internal/worker:445:5)
+    at ThreadsWorker.send (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/threads/ThreadsWorker.js:58:17)
+    at Worker.send (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:130:17)
+    at Worker.call (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:147:12)
+    at /Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:119:12
+    at new Promise (<anonymous>)
+    at Worker.sendSharedReference (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:118:12)
+    at /Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:109:20
+    at Array.map (<anonymous>)
+DOMException [DataCloneError]: function fn(...args) {
+    return new Promise((resolve, reject) => {
+      ArrayPrototypePush(args, (err, ...va...<omitted>... } could not be cloned.
+    at new DOMException (node:internal/per_context/domexception:76:18)
+    at Worker.postMessage (node:internal/worker:445:5)
+    at ThreadsWorker.send (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/threads/ThreadsWorker.js:58:17)
+    at Worker.send (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:130:17)
+    at Worker.call (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:147:12)
+    at /Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:119:12
+    at new Promise (<anonymous>)
+    at Worker.sendSharedReference (/Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:118:12)
+    at /Users/murilogama/development/landing-pages/diskguincho24horas/node_modules/.pnpm/node_modules/@parcel/workers/lib/Worker.js:109:20
+    at Array.map (<anonymous>)
+Building...
+ ELIFECYCLE  Command failed with exit code 1.

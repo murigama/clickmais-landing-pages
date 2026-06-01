@@ -1,0 +1,685 @@
+/* ============================================
+   DRA. LISSANYA — Premium Landing Page
+   Black + Gold Legal Immersion Course
+   ============================================ */
+
+/* ----- 1. CSS Reset (modern, minimal) ----- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* ----- 2. Custom Properties ----- */
+
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E8D48B;
+  --gold-dark: #A07D2F;
+  --black: #0A0A0A;
+  --dark: #141414;
+  --dark-surface: #1A1A1A;
+  --dark-border: #2A2A2A;
+  --white: #F5F5F0;
+  --white-muted: #B0AFA8;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+
+  --container-max: 1280px;
+  --section-padding: clamp(4rem, 8vw, 8rem) clamp(1rem, 4vw, 2rem);
+  --transition-base: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ----- 3. Base Styles ----- */
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--white);
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--black);
+}
+
+/* ----- 4. Layout ----- */
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 2rem);
+}
+
+.section {
+  padding: var(--section-padding);
+}
+
+.section--alt {
+  background: var(--dark);
+}
+
+/* ----- 5. Components ----- */
+
+/* --- Button CTA --- */
+
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+  color: var(--black);
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.02em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all var(--transition-base);
+  box-shadow: 0 4px 20px rgba(201, 168, 76, 0.3);
+}
+
+.btn-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(201, 168, 76, 0.5);
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+}
+
+.btn-cta:active {
+  transform: translateY(0);
+}
+
+/* --- Button CTA Dark (for gold-background sections) --- */
+
+.btn-cta--dark {
+  background: var(--black);
+  color: var(--gold);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn-cta--dark:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  background: #1a1a1a;
+}
+
+/* --- Section Label --- */
+
+.section-label {
+  display: inline-block;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-family: var(--font-body);
+}
+
+/* --- Section Headline --- */
+
+.section-headline {
+  margin-bottom: 1.5rem;
+}
+
+.section-headline .gold,
+.gold {
+  color: var(--gold);
+}
+
+.section-label--dark {
+  color: var(--black);
+  opacity: 0.7;
+}
+
+/* --- Section Subheadline --- */
+
+.section-subheadline {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: var(--white-muted);
+  margin-bottom: 2rem;
+  max-width: 700px;
+  line-height: 1.7;
+}
+
+/* --- Section Text --- */
+
+.section-text {
+  color: var(--white-muted);
+  max-width: 650px;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+/* --- Bullet List --- */
+
+.bullet-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+/* --- Bullet Item --- */
+
+.bullet-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 1.05rem;
+  color: var(--white);
+}
+
+.bullet-item svg,
+.bullet-item i {
+  color: var(--gold);
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+}
+
+/* ----- 6. HERO Section ----- */
+
+#hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 10, 10, 0.7) 0%,
+    rgba(10, 10, 10, 0.85) 50%,
+    rgba(10, 10, 10, 0.95) 100%
+  );
+  z-index: 1;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 980px;
+  padding: 2rem;
+}
+
+.hero__logo {
+  width: clamp(120px, 20vw, 200px);
+  margin: 0 auto 2.5rem;
+  filter: drop-shadow(0 4px 20px rgba(201, 168, 76, 0.3));
+}
+
+.hero__headline {
+  margin-bottom: 1.5rem;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+}
+
+.hero__subheadline {
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  color: var(--white-muted);
+  margin-bottom: 1.5rem;
+  max-width: 700px;
+  margin-inline: auto;
+}
+
+.hero__text {
+  color: var(--white-muted);
+  margin-bottom: 2rem;
+  font-size: 1rem;
+  max-width: 650px;
+  margin-inline: auto;
+}
+
+.hero__bullets {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.hero__bullet {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+
+.hero__bullet svg {
+  color: var(--gold);
+  width: 20px;
+  height: 20px;
+}
+
+.hero__scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  animation: bounce 2s ease-in-out infinite;
+  color: var(--gold);
+  opacity: 0.6;
+}
+
+/* ----- 7. Section: O Que Você Vai Aprender ----- */
+
+.aprendizado__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.aprendizado__image {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.aprendizado__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aprendizado__content {
+  /* Content wrapper — receives headline, subheadline, bullet list, CTA */
+}
+
+.aprendizado__bullets {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+/* ----- 8. Section: Diferenciais ----- */
+
+#diferenciais {
+  position: relative;
+}
+
+.diferenciais__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.diferenciais__image {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.diferenciais__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.diferenciais__content {
+  /* Content wrapper */
+}
+
+.diferenciais__items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.diferencial-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--dark-border);
+  background: var(--dark-surface);
+  transition: all var(--transition-base);
+}
+
+.diferencial-item:hover {
+  border-color: var(--gold-dark);
+  transform: translateX(4px);
+}
+
+.diferencial-item__icon {
+  flex-shrink: 0;
+  color: var(--gold);
+}
+
+.diferencial-item__icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.diferencial-item__title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--white);
+  margin-bottom: 0.25rem;
+}
+
+.diferencial-item__text {
+  color: var(--white-muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* ----- 9. Section: Professora ----- */
+
+.professora__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.professora__image-wrapper {
+  position: relative;
+}
+
+.professora__image-wrapper::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border: 2px solid var(--gold-dark);
+  border-radius: 16px;
+  opacity: 0.5;
+}
+
+.professora__image-wrapper img {
+  border-radius: 12px;
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 3 / 4;
+}
+
+.professora__content {
+  /* Text content side */
+}
+
+.professora__name {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.professora__oab {
+  font-size: 0.9rem;
+  color: var(--white-muted);
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+/* ----- 10. Section: CTA Final / Inscrição ----- */
+
+#inscricao {
+  background: linear-gradient(135deg, var(--gold-dark), var(--gold), var(--gold-light));
+  text-align: center;
+  color: var(--black);
+}
+
+.inscricao__content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.section--cta-final {
+  position: relative;
+  overflow: hidden;
+}
+
+#inscricao h1,
+#inscricao h2,
+#inscricao h3,
+#inscricao p,
+#inscricao span {
+  color: var(--black);
+}
+
+.inscricao__headline {
+  color: var(--black);
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.inscricao__subheadline {
+  color: rgba(0, 0, 0, 0.7);
+  max-width: 700px;
+  margin: 0 auto 1.5rem;
+}
+
+.inscricao__text {
+  color: rgba(0, 0, 0, 0.8);
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.inscricao__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.inscricao__badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(0, 0, 0, 0.1);
+  padding: 0.6rem 1.2rem;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--black);
+}
+
+.inscricao__badge svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ----- 11. Footer ----- */
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--dark-border);
+  font-size: 0.85rem;
+  color: var(--white-muted);
+}
+
+/* ----- 12. Animations ----- */
+
+/* Fade-in on scroll — visível por padrão, animação só se suportado */
+
+.animate-on-scroll {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scroll-driven animations (Chrome 115+) */
+@supports (animation-timeline: view()) {
+  .animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 30%;
+  }
+}
+
+/* JS IntersectionObserver fallback */
+body.js-animate-ready .animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+body.js-animate-ready .animate-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hero bounce */
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-10px);
+  }
+}
+
+/* CTA pulse glow */
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    box-shadow: 0 4px 20px rgba(201, 168, 76, 0.3);
+  }
+  50% {
+    box-shadow: 0 4px 30px rgba(201, 168, 76, 0.6);
+  }
+}
+
+.btn-cta--pulse {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-on-scroll {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+  .hero__scroll-hint {
+    animation: none;
+  }
+  .btn-cta--pulse {
+    animation: none;
+  }
+}
+
+/* ----- 13. Responsiveness ----- */
+
+/* Tablet & Desktop — 768px */
+
+@media (min-width: 768px) {
+  .aprendizado__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .aprendizado__bullets {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .diferenciais__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .professora__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero__content {
+    padding: 3rem;
+  }
+}

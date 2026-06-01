@@ -1,0 +1,17 @@
+{
+  "name": "parcel-vanilla-starter",
+  "private": true,
+  "version": "0.0.0",
+  "source": "src/index.html",
+  "scripts": {
+    "dev": "parcel",
+    "start": "parcel",
+    "build": "parcel build"
+  },
+  "dependencies": {
+    "lucide": "^1.16.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.14.0"
+  }
+}
