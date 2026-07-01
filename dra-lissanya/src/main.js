@@ -21,6 +21,7 @@ import {
   MapPin,
   ChevronDown,
   ArrowRight,
+  Calendar,
 } from 'lucide';
 
 // ──────────────────────────────────────────────
@@ -49,6 +50,7 @@ function inicializarIcones() {
       MapPin,
       ChevronDown,
       ArrowRight,
+      Calendar,
     },
   });
 }
