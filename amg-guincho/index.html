@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMG Guincho e Oficina - Atendimento 24h</title>
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body class="bg-white">
+
+  <!-- Hero Banner -->
+  <section id="hero" class="relative w-full h-screen max-h-[800px] bg-cover bg-center" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/foto_banner.jpeg');">
+    <div class="container-custom flex flex-col items-center justify-center h-full text-center text-white">
+      <div class="mb-6">
+        <img src="images/logo_site.png" alt="AMG Guincho" class="h-48 w-auto mx-auto">
+      </div>
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">AMG Guincho e Oficina</h1>
+      <p class="text-xl md:text-2xl mb-8 max-w-2xl">Atendimento 24 horas para guincho, reboque e serviços mecânicos de confiança</p>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="tel:+5582982138450" class="btn-primary">Entre em Contato</a>
+        <a href="#servicos" class="btn-secondary">Conheça Nossos Serviços</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção de Serviços -->
+  <section id="servicos" class="py-20 bg-gray-50">
+    <div class="container-custom">
+      <h2 class="text-4xl font-bold text-center mb-12">Nossos Serviços</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Card 1 -->
+        <div class="service-card">
+          <img src="images/icon-guincho.png" alt="Guincho" class="h-16 w-16 mb-4 object-contain">
+          <h3 class="text-xl font-bold mb-4">Guincho e Reboque Veicular 24h</h3>
+          <p class="text-gray-600">Atendimento rápido para carros, motos e veículos leves, em casos de pane, acidente ou transporte programado.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card">
+          <img src="images/icon-oficina-mecanica.png" alt="Oficina Mecânica" class="h-16 w-16 mb-4 object-contain">
+          <h3 class="text-xl font-bold mb-4">Oficina Mecânica</h3>
+          <p class="text-gray-600">Serviços mecânicos em geral, manutenção preventiva e corretiva, sempre com diagnóstico preciso e peças de qualidade.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card">
+          <img src="images/icon-socorro-mecanico.png" alt="Socorro Mecânico" class="h-16 w-16 mb-4 object-contain">
+          <h3 class="text-xl font-bold mb-4">Socorro Mecânico</h3>
+          <p class="text-gray-600">Pane seca, bateria descarregada, problemas mecânicos leves e suporte emergencial no local.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card">
+          <img src="images/icon-manutencao-preventiva.png" alt="Manutenção Preventiva" class="h-16 w-16 mb-4 object-contain">
+          <h3 class="text-xl font-bold mb-4">Manutenção Preventiva</h3>
+          <p class="text-gray-600">Revisões para evitar imprevistos e garantir mais segurança e durabilidade ao seu veículo.</p>
+        </div>
+      </div>
+      <div class="flex justify-center mt-12">
+        <a href="tel:+5582982138450" class="btn-primary">Solicitar Serviço</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Quem Somos -->
+  <section id="quemsomos" class="py-20 bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <img src="images/foto_banner.jpeg" alt="AMG Guincho" class="rounded-lg shadow-lg w-full">
+        </div>
+        <div>
+          <h2 class="text-4xl font-bold mb-6">Quem Somos</h2>
+          <p class="text-lg text-gray-700 mb-4">
+            A <strong>AMG Guinchos e Oficina</strong> é especializada em guincho, reboque veicular e serviços mecânicos, oferecendo atendimento rápido, seguro e de confiança. Atuamos com foco em qualidade, agilidade e transparência, garantindo a melhor solução para o seu veículo, seja em situações de emergência ou manutenção.
+          </p>
+          <p class="text-lg text-gray-700">
+            Nossa equipe é formada por profissionais experientes, equipamentos modernos e atendimento humanizado, sempre prontos para ajudar você <strong>24 horas por dia</strong>.
+          </p>
+          <p class="text-lg text-red-600 font-bold mt-6">Na AMG, seu veículo está em boas mãos.</p>
+          <a href="tel:+5582982138450" class="inline-block btn-primary mt-8">Fale Conosco</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Galeria de Fotos -->
+  <section id="galeria" class="py-20 bg-gray-50">
+    <div class="container-custom">
+      <h2 class="text-4xl font-bold text-center mb-12">Galeria</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        
+        <div class="aspect-square overflow-hidden rounded-lg shadow-lg cursor-pointer hover:shadow-xl transition">
+          <img src="images/foto_01.jpeg" alt="Serviço 1" class="gallery-image w-full h-full object-cover hover:scale-105 transition">
+        </div>
+
+        <div class="aspect-square overflow-hidden rounded-lg shadow-lg cursor-pointer hover:shadow-xl transition">
+          <img src="images/foto_02.jpeg" alt="Serviço 2" class="gallery-image w-full h-full object-cover hover:scale-105 transition">
+        </div>
+
+        <div class="aspect-square overflow-hidden rounded-lg shadow-lg cursor-pointer hover:shadow-xl transition">
+          <img src="images/foto_03.jpeg" alt="Serviço 3" class="gallery-image w-full h-full object-cover hover:scale-105 transition">
+        </div>
+
+        <div class="aspect-square overflow-hidden rounded-lg shadow-lg cursor-pointer hover:shadow-xl transition">
+          <img src="images/foto_04.jpeg" alt="Serviço 4" class="gallery-image w-full h-full object-cover hover:scale-105 transition">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Instagram -->
+  <section id="instagram" class="py-20 bg-white">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-4xl font-bold mb-4">Acompanhe no Instagram</h2>
+          <p class="text-lg text-gray-700 mb-8">Veja nossos atendimentos, bastidores e novidades diárias. Siga nosso perfil e fique por dentro.</p>
+          <a href="https://www.instagram.com/amg.guinchoss/" target="_blank" rel="noopener noreferrer" class="inline-block btn-primary">Curtir no Instagram</a>
+        </div>
+        <div class="flex justify-center md:justify-end">
+          <img src="images/img-instagram.png" alt="Instagram AMG Guincho" class="max-w-md">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção CTA -->
+  <section id="cta" class="py-20 bg-white relative">
+    <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gray-50"></div>
+    <div class="container-custom">
+      <div class="relative rounded-2xl overflow-hidden bg-cover bg-center p-12 md:p-20" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/foto_cta.jpeg');">
+        <div class="text-center text-white">
+          <h2 class="text-4xl md:text-5xl font-bold mb-4">Precisa de Ajuda?</h2>
+          <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto">Estamos disponíveis 24 horas por dia, 7 dias por semana para atender você com rapidez e profissionalismo.</p>
+          <a href="tel:+5582982138450" class="inline-block btn-primary bg-red-600 hover:bg-red-700">Solicitar Serviço Agora</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Contato -->
+  <section id="contato" class="py-20 bg-gray-50">
+    <div class="container-custom">
+      <h2 class="text-4xl font-bold text-center mb-12">Entre em Contato</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        
+        <!-- Informações de Contato -->
+        <div class="space-y-8">
+          <div>
+            <h3 class="text-xl font-bold mb-2 flex items-center">
+              <span class="inline-block w-8 h-8 bg-red-600 text-white rounded-full flex items-center justify-center mr-3">
+                <img src="images/icon-map-pin.svg" alt="Endereço" class="w-5 h-5">
+              </span>
+              Endereço
+            </h3>
+            <p class="text-gray-600 ml-11">R. F, 7 - Qd. E Lote 07 - Antares<br>Maceió - AL, 57048-158</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-2 flex items-center">
+              <span class="inline-block w-8 h-8 bg-red-600 text-white rounded-full flex items-center justify-center mr-3">
+                <img src="images/icon-phone.svg" alt="Telefone" class="w-5 h-5">
+              </span>
+              Telefone
+            </h3>
+            <p class="text-gray-600 ml-11">
+              <a href="tel:+5582982138450" class="hover:text-red-600 transition">(82) 98213-8450</a>
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-2 flex items-center">
+              <span class="inline-block w-8 h-8 bg-red-600 text-white rounded-full flex items-center justify-center mr-3">
+                <img src="images/icon-clock.svg" alt="Horário" class="w-5 h-5">
+              </span>
+              Horário de Funcionamento
+            </h3>
+            <p class="text-gray-600 ml-11">
+              <strong>24 horas por dia</strong><br>
+              Inclusive domingos e feriados
+            </p>
+          </div>
+        </div>
+
+        <!-- Mapa -->
+        <div class="rounded-lg overflow-hidden shadow-lg h-80">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3934.2752983258083!2d-35.73971480000001!3d-9.5715206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x70147d89ea8d96d%3A0x507577dc7dcf737f!2sAMG%20Auto%20Mec%C3%A2nica%20Gonzaga!5e0!3m2!1spt-BR!2sbr!4v1770163719030!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-secondary text-white py-12">
+    <div class="container-custom text-center">
+      <div class="mb-6">
+        <img src="images/logo_site.png" alt="AMG Guincho" class="h-48 w-auto mx-auto">
+      </div>
+      <p class="text-gray-400 mb-2">&copy; 2024 AMG Guincho e Oficina. Todos os direitos reservados.</p>
+      <p class="text-gray-500 text-sm">Atendimento 24 horas | Segurança e confiança para seu veículo</p>
+    </div>
+  </footer>
+
+  <!-- Botão WhatsApp Flutuante -->
+  <a href="https://wa.me/5582982138450?text=Vim%20do%20site%20e%20gostaria%20de%20mais%20informações" 
+     class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg hover:shadow-xl transition z-30" 
+     target="_blank" 
+     rel="noopener noreferrer"
+     title="Fale conosco no WhatsApp">
+    <img src="images/icon-whatsapp.svg" alt="WhatsApp" class="w-6 h-6">
+  </a>
+
+  <script type="module" src="src/script.js"></script>
+</body>
+</html>
