@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eletroluz — Materiais elétricos e iluminação em Maceió</title>
+    <meta
+      name="description"
+      content="Há mais de 40 anos, a Eletroluz oferece materiais elétricos de qualidade, iluminação e soluções para residências, comércios e indústrias em Maceió e Alagoas."
+    />
+    <meta name="theme-color" content="#FF0008" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Eletroluz" />
+    <meta property="og:title" content="Eletroluz — Materiais elétricos e iluminação em Maceió" />
+    <meta
+      property="og:description"
+      content="Materiais elétricos, iluminação e soluções elétricas para residências, comércios e indústrias, com atendimento especializado."
+    />
+    <!-- TODO: og:image precisa de URL absoluta (ex.: https://SEU-DOMINIO/og-image.jpg, 1200×630).
+         Adicione quando o domínio definitivo estiver publicado:
+         <meta property="og:image" content="https://SEU-DOMINIO/og-image.jpg" />
+         <meta property="og:url" content="https://SEU-DOMINIO/" /> -->
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./assets/logo.png" />
+    <link rel="apple-touch-icon" href="./assets/logo.png" />
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+    />
+
+    <link rel="stylesheet" href="./styles/main.css" />
+
+    <!-- Habilita estados iniciais das animações apenas quando há JS -->
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+
+    <!-- Dados estruturados -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "name": "Eletroluz — Farol",
+            "description": "Materiais elétricos, iluminação e soluções elétricas desde 1982.",
+            "foundingDate": "1982",
+            "telephone": "+55-82-3036-1333",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Av. Fernandes Lima, 909 — Farol",
+              "addressLocality": "Maceió",
+              "addressRegion": "AL",
+              "addressCountry": "BR"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "07:00",
+                "closes": "18:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "07:00",
+                "closes": "12:00"
+              }
+            ]
+          },
+          {
+            "@type": "LocalBusiness",
+            "name": "Eletroluz — Jatiúca",
+            "description": "Materiais elétricos, iluminação e soluções elétricas desde 1982.",
+            "foundingDate": "1982",
+            "telephone": "+55-82-2126-0020",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Av. Dr. Júlio Marques Luz, 1298 — Jatiúca",
+              "addressLocality": "Maceió",
+              "addressRegion": "AL",
+              "postalCode": "57035-700",
+              "addressCountry": "BR"
+            },
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "07:00",
+                "closes": "18:00"
+              },
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "07:00",
+                "closes": "12:00"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a
+      href="#conteudo"
+      class="sr-only z-[60] rounded-lg bg-brand-500 px-4 py-2 text-base font-semibold text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+      >Pular para o conteúdo</a
+    >
+
+    <!-- ================================================================
+         HEADER
+         ================================================================ -->
+    <header
+      data-header
+      class="sticky top-0 z-50 bg-white transition-shadow duration-300 data-[scrolled=true]:shadow-lg data-[scrolled=true]:shadow-black/5"
+    >
+      <div class="mx-auto flex h-18 max-w-7xl items-center justify-between gap-4 px-4 sm:h-20 sm:px-6 lg:px-8">
+        <a href="#hero" class="flex items-center gap-3 rounded-xl" aria-label="Eletroluz — voltar ao início">
+          <img
+            src="./assets/logo.png"
+            alt=""
+            width="48"
+            height="48"
+            class="size-10 rounded-xl sm:size-12"
+            decoding="async"
+          />
+          <span class="font-display text-xl font-semibold tracking-tight text-ink sm:text-2xl">Eletroluz</span>
+        </a>
+
+        <a
+          href="https://wa.me/5582988111314"
+          data-wa="geral"
+          target="_blank"
+          rel="noopener"
+          class="btn-primary px-4 py-2.5 shadow-md sm:px-5"
+        >
+          <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+          </svg>
+          <span class="sm:hidden">WhatsApp</span>
+          <span class="hidden sm:inline">Falar no WhatsApp</span>
+          <span class="sr-only">(abre em nova aba)</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <!-- ================================================================
+           HERO
+           ================================================================ -->
+      <section
+        id="hero"
+        class="on-dark relative isolate scroll-mt-20 overflow-hidden bg-dark-950 text-white"
+      >
+        <!-- Banner (LCP): sem lazy-load, prioridade alta; o Parcel gera as versões WebP redimensionadas -->
+        <img
+          src="./assets/banner.jpg?as=webp&width=1600"
+          srcset="
+            ./assets/banner.jpg?as=webp&width=800   800w,
+            ./assets/banner.jpg?as=webp&width=1600 1600w,
+            ./assets/banner.jpg?as=webp&width=2400 2400w
+          "
+          sizes="100vw"
+          alt="Luminárias pendentes acesas em tons de cobre, dourado e branco"
+          width="2801"
+          height="2101"
+          fetchpriority="high"
+          decoding="async"
+          class="absolute inset-0 -z-20 size-full object-cover object-center lg:object-right"
+        />
+
+        <!-- Overlays para garantir contraste do texto sobre a foto -->
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+          <!-- Mobile: véu uniforme | Desktop: gradiente da esquerda (texto) para a direita (foto) -->
+          <div
+            class="absolute inset-0 bg-dark-950/80 lg:bg-transparent lg:bg-linear-to-r lg:from-dark-950 lg:via-dark-950/85 lg:to-dark-950/25"
+          ></div>
+          <div class="absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-dark-950/70 to-transparent"></div>
+          <!-- Grade sutil -->
+          <div
+            class="absolute inset-0 opacity-[0.06] [background-image:linear-gradient(to_right,white_1px,transparent_1px),linear-gradient(to_bottom,white_1px,transparent_1px)] [background-size:64px_64px] [mask-image:radial-gradient(ellipse_at_center,black_30%,transparent_75%)]"
+          ></div>
+          <!-- Brilho radial (glow) sutil -->
+          <div
+            class="absolute -top-40 right-[-10%] size-[42rem] rounded-full bg-[radial-gradient(circle,var(--color-glow)_0%,transparent_65%)] opacity-[0.10] blur-2xl"
+          ></div>
+          <div
+            class="absolute -bottom-48 -left-32 size-[30rem] rounded-full bg-[radial-gradient(circle,var(--color-brand-500)_0%,transparent_65%)] opacity-[0.12] blur-2xl"
+          ></div>
+        </div>
+
+        <div
+          class="mx-auto flex max-w-7xl items-center px-4 py-20 sm:px-6 sm:py-24 lg:min-h-[640px] lg:px-8 lg:py-32"
+        >
+          <div class="max-w-3xl">
+            <h1
+              data-reveal
+              class="text-4xl leading-[1.1] font-bold tracking-tight sm:text-5xl lg:text-6xl"
+            >
+              Tudo para <span class="text-brand-400">iluminar</span>, proteger e dar vida aos seus projetos.
+            </h1>
+            <p
+              data-reveal
+              style="--reveal-delay: 120ms"
+              class="mt-6 max-w-2xl text-lg leading-relaxed text-white/85 sm:text-xl"
+            >
+              Há mais de 40 anos, a Eletroluz oferece materiais elétricos de qualidade, iluminação e soluções para
+              residências, comércios e indústrias, com atendimento especializado e as melhores marcas do mercado.
+            </p>
+            <div data-reveal style="--reveal-delay: 240ms" class="mt-10">
+              <a href="#servicos" class="btn-primary group px-7 py-4">
+                ENCONTRE O QUE VOCÊ PRECISA
+                <svg
+                  class="size-5 transition-transform duration-200 group-hover:translate-y-0.5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 5v14" />
+                  <path d="m19 12-7 7-7-7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Faixa vermelha inferior -->
+        <div aria-hidden="true" class="h-1.5 bg-linear-to-r from-brand-500 via-brand-500 to-transparent"></div>
+      </section>
+
+      <!-- ================================================================
+           SERVIÇOS
+           ================================================================ -->
+      <section id="servicos" class="scroll-mt-20 bg-surface py-20 sm:py-24 lg:py-28">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-3xl text-center">
+            <h2 data-reveal class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+              Soluções elétricas para todos os seus projetos
+            </h2>
+            <p data-reveal style="--reveal-delay: 100ms" class="mt-5 text-lg leading-relaxed text-muted">
+              Da iluminação aos materiais para instalações elétricas, você encontra na Eletroluz produtos de qualidade e
+              uma equipe preparada para ajudar você a escolher a solução certa.
+            </p>
+          </div>
+
+          <ul class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+            <!-- Card: Iluminação e Luminárias -->
+            <li
+              data-reveal
+              class="group flex flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-black/5 transition-shadow duration-300 hover:shadow-xl hover:shadow-black/5"
+            >
+              <div class="flex size-14 items-center justify-center rounded-2xl bg-brand-500/10 text-brand-500">
+                <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" />
+                  <path d="M9 18h6" />
+                  <path d="M10 22h4" />
+                </svg>
+              </div>
+              <h3 class="mt-6 text-xl font-semibold text-ink">Iluminação e Luminárias</h3>
+              <p class="mt-3 flex-1 leading-relaxed text-muted">
+                Transforme seus ambientes com iluminação que combina funcionalidade, economia e estilo. Encontre lâmpadas
+                LED, luminárias, refletores e outras soluções para residências, comércios e indústrias.
+              </p>
+              <a
+                href="https://wa.me/5582988111314"
+                data-wa="iluminacao"
+                target="_blank"
+                rel="noopener"
+                class="mt-6 inline-flex items-center gap-2 self-start rounded-md font-semibold text-brand-500 transition-colors hover:text-brand-600"
+              >
+                Saiba mais
+                <span class="sr-only">sobre Iluminação e Luminárias no WhatsApp (abre em nova aba)</span>
+                <svg class="size-4 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </li>
+
+            <!-- Card: Materiais Elétricos -->
+            <li
+              data-reveal
+              style="--reveal-delay: 100ms"
+              class="group flex flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-black/5 transition-shadow duration-300 hover:shadow-xl hover:shadow-black/5"
+            >
+              <div class="flex size-14 items-center justify-center rounded-2xl bg-brand-500/10 text-brand-500">
+                <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22v-5" />
+                  <path d="M9 8V2" />
+                  <path d="M15 8V2" />
+                  <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z" />
+                </svg>
+              </div>
+              <h3 class="mt-6 text-xl font-semibold text-ink">Materiais Elétricos</h3>
+              <p class="mt-3 flex-1 leading-relaxed text-muted">
+                Tudo o que você precisa para instalações elétricas com segurança e qualidade. Fios, cabos, disjuntores,
+                quadros de distribuição, tomadas, interruptores e muito mais.
+              </p>
+              <a
+                href="https://wa.me/5582988111314"
+                data-wa="materiais"
+                target="_blank"
+                rel="noopener"
+                class="mt-6 inline-flex items-center gap-2 self-start rounded-md font-semibold text-brand-500 transition-colors hover:text-brand-600"
+              >
+                Saiba mais
+                <span class="sr-only">sobre Materiais Elétricos no WhatsApp (abre em nova aba)</span>
+                <svg class="size-4 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </li>
+
+            <!-- Card: Ferramentas -->
+            <li
+              data-reveal
+              style="--reveal-delay: 200ms"
+              class="group flex flex-col rounded-2xl bg-white p-8 shadow-sm ring-1 ring-black/5 transition-shadow duration-300 hover:shadow-xl hover:shadow-black/5 md:col-span-2 lg:col-span-1"
+            >
+              <div class="flex size-14 items-center justify-center rounded-2xl bg-brand-500/10 text-brand-500">
+                <svg class="size-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
+              </div>
+              <h3 class="mt-6 text-xl font-semibold text-ink">Ferramentas</h3>
+              <p class="mt-3 flex-1 leading-relaxed text-muted">
+                Conte com ferramentas profissionais para eletricistas e instaladores realizarem seus trabalhos com mais
+                segurança e precisão. Encontre alicates, chaves de fenda, multímetros e equipamentos de segurança.
+              </p>
+              <a
+                href="https://wa.me/5582988111314"
+                data-wa="ferramentas"
+                target="_blank"
+                rel="noopener"
+                class="mt-6 inline-flex items-center gap-2 self-start rounded-md font-semibold text-brand-500 transition-colors hover:text-brand-600"
+              >
+                Saiba mais
+                <span class="sr-only">sobre Ferramentas no WhatsApp (abre em nova aba)</span>
+                <svg class="size-4 transition-transform duration-200 group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           LÂMPADAS LED E LUMINÁRIAS
+           ================================================================ -->
+      <section
+        id="lampadas-led"
+        class="on-dark relative isolate scroll-mt-20 overflow-hidden bg-dark-950 py-20 text-white sm:py-24 lg:py-28"
+      >
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 -z-10">
+          <div
+            class="absolute top-1/2 right-0 size-[36rem] -translate-y-1/2 translate-x-1/3 rounded-full bg-[radial-gradient(circle,var(--color-brand-500)_0%,transparent_65%)] opacity-[0.15] blur-2xl"
+          ></div>
+        </div>
+
+        <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+          <div>
+            <h2 data-reveal class="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
+              Ilumine melhor. Economize mais.
+            </h2>
+            <p data-reveal style="--reveal-delay: 100ms" class="mt-6 text-lg leading-relaxed text-white/80">
+              <strong class="font-semibold text-white">Oferta especial Eletroluz:</strong> aproveite
+              <strong class="font-semibold text-white"
+                ><span class="text-brand-400">até 20% OFF</span> em lâmpadas LED e luminárias selecionadas</strong
+              >
+              e encontre a iluminação ideal para sua casa, comércio ou projeto.
+            </p>
+            <p data-reveal style="--reveal-delay: 180ms" class="mt-4 text-lg leading-relaxed text-white/80">
+              É a oportunidade de renovar seus ambientes com produtos de qualidade, mais eficiência e o suporte de quem
+              entende de iluminação.
+            </p>
+            <div data-reveal style="--reveal-delay: 260ms" class="mt-10">
+              <a
+                href="https://wa.me/5582988111314"
+                data-wa="oferta"
+                target="_blank"
+                rel="noopener"
+                class="btn-primary px-7 py-4"
+              >
+                <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+                </svg>
+                APROVEITAR A OFERTA
+                <span class="sr-only">(abre em nova aba)</span>
+              </a>
+            </div>
+          </div>
+
+          <div data-reveal style="--reveal-delay: 150ms" class="relative mx-auto w-full max-w-md lg:max-w-lg">
+            <div
+              aria-hidden="true"
+              class="absolute -inset-4 -z-10 rounded-[2rem] bg-linear-to-tr from-brand-500/40 via-brand-500/10 to-glow/20 blur-2xl"
+            ></div>
+            <img
+              src="./assets/home-lampadas-led-e-luminarias.jpg"
+              alt="Peça promocional do Feirão Eletroluz com destaque para iluminação e materiais elétricos nas lojas do Farol e da Jatiúca"
+              width="1440"
+              height="1920"
+              loading="lazy"
+              decoding="async"
+              class="h-auto w-full rounded-2xl shadow-2xl ring-1 shadow-black/40 ring-white/10"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           POR QUE NOS ESCOLHER
+           ================================================================ -->
+      <section id="por-que-nos-escolher" class="scroll-mt-20 bg-white py-20 sm:py-24 lg:py-28">
+        <div class="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+          <div data-reveal class="relative order-2 mx-auto w-full max-w-md lg:order-1 lg:max-w-none">
+            <div
+              aria-hidden="true"
+              class="absolute -bottom-4 -left-4 -z-10 h-2/3 w-2/3 rounded-2xl bg-brand-500/10"
+            ></div>
+            <img
+              src="./assets/home-porque-nos-escolher.jpg"
+              alt="Caminhão de entregas da Eletroluz estacionado em rua de Maceió, com a marca nas cores vermelho, amarelo e branco"
+              width="1440"
+              height="1796"
+              loading="lazy"
+              decoding="async"
+              class="relative h-auto w-full rounded-2xl shadow-xl shadow-black/10"
+            />
+          </div>
+
+          <div class="order-1 lg:order-2">
+            <h2 data-reveal class="text-3xl font-bold tracking-tight text-ink sm:text-4xl">
+              Mais de 40 anos iluminando e conectando Alagoas
+            </h2>
+
+            <ul class="mt-10 space-y-8">
+              <li data-reveal class="flex gap-5">
+                <div class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                  <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+                    <circle cx="12" cy="8" r="6" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-ink">Experiência desde 1982</h3>
+                  <p class="mt-2 leading-relaxed text-muted">
+                    São mais de quatro décadas de atuação no mercado de materiais elétricos, construindo uma história de
+                    confiança em Alagoas.
+                  </p>
+                </div>
+              </li>
+
+              <li data-reveal style="--reveal-delay: 80ms" class="flex gap-5">
+                <div class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                  <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-ink">Produtos de qualidade</h3>
+                  <p class="mt-2 leading-relaxed text-muted">
+                    Trabalhamos com marcas reconhecidas e uma ampla variedade de produtos para diferentes necessidades e
+                    projetos.
+                  </p>
+                </div>
+              </li>
+
+              <li data-reveal style="--reveal-delay: 160ms" class="flex gap-5">
+                <div class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                  <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z" />
+                    <path d="M21 16v2a4 4 0 0 1-4 4h-5" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-ink">Atendimento especializado</h3>
+                  <p class="mt-2 leading-relaxed text-muted">
+                    Nossa equipe é formada por profissionais qualificados e preparados para ajudar você a encontrar a
+                    solução adequada.
+                  </p>
+                </div>
+              </li>
+
+              <li data-reveal style="--reveal-delay: 240ms" class="flex gap-5">
+                <div class="flex size-12 shrink-0 items-center justify-center rounded-xl bg-brand-500/10 text-brand-500">
+                  <svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-lg font-semibold text-ink">Presença em Alagoas</h3>
+                  <p class="mt-2 leading-relaxed text-muted">
+                    São três lojas estrategicamente localizadas em Farol, Jatiúca e Arapiraca, facilitando o acesso aos
+                    nossos produtos e serviços.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           CTA FINAL
+           ================================================================ -->
+      <section id="cta-final" class="on-dark relative isolate scroll-mt-20 overflow-hidden bg-brand-500 py-20 text-white sm:py-24">
+        <!-- Linhas decorativas inspiradas no símbolo da logo -->
+        <svg
+          aria-hidden="true"
+          class="pointer-events-none absolute -right-20 bottom-0 -z-10 h-full w-auto opacity-15"
+          viewBox="0 0 400 300"
+          fill="#FFFFFF"
+        >
+          <polygon points="0,150 300,70 300,92 30,160" />
+          <polygon points="30,200 330,120 330,142 60,210" />
+          <polygon points="60,250 360,170 360,192 90,260" />
+        </svg>
+
+        <div class="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+          <h2 data-reveal class="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
+            Encontre tudo o que seu projeto precisa na Eletroluz
+          </h2>
+          <p data-reveal style="--reveal-delay: 100ms" class="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-white">
+            Seja para construir, reformar, iluminar ou realizar uma instalação elétrica, conte com uma equipe experiente e
+            produtos de qualidade para fazer a escolha certa.
+          </p>
+
+          <div
+            data-reveal
+            style="--reveal-delay: 200ms"
+            class="mt-10 flex flex-col items-stretch justify-center gap-4 sm:flex-row sm:items-center"
+          >
+            <a
+              href="https://wa.me/5582988111314"
+              data-wa="especialista"
+              target="_blank"
+              rel="noopener"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-4 text-base font-semibold tracking-wide text-brand-500 shadow-lg shadow-black/10 transition-colors duration-200 hover:bg-surface hover:text-brand-600"
+            >
+              <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+              </svg>
+              FALAR COM UM ESPECIALISTA
+              <span class="sr-only">(abre em nova aba)</span>
+            </a>
+            <a
+              href="#lojas"
+              class="inline-flex items-center justify-center gap-2 rounded-xl border-2 border-white px-7 py-3.5 text-base font-semibold tracking-wide text-white transition-colors duration-200 hover:bg-white/10"
+            >
+              <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              ENCONTRE UMA LOJA
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         FOOTER / LOJAS
+         ================================================================ -->
+    <footer id="lojas" class="on-dark scroll-mt-20 bg-dark-950 text-white/70">
+      <div class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+        <div class="grid gap-12 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+          <!-- Marca -->
+          <div class="lg:col-span-4">
+            <a href="#hero" class="inline-flex items-center gap-3 rounded-xl" aria-label="Eletroluz — voltar ao início">
+              <img
+                src="./assets/logo.png"
+                alt=""
+                width="48"
+                height="48"
+                loading="lazy"
+                decoding="async"
+                class="size-12 rounded-xl"
+              />
+              <span class="font-display text-2xl font-semibold tracking-tight text-white">Eletroluz</span>
+            </a>
+            <p class="mt-5 max-w-xs leading-relaxed">
+              Materiais elétricos, iluminação e soluções elétricas desde 1982.
+            </p>
+          </div>
+
+          <!-- Contatos -->
+          <div class="lg:col-span-3">
+            <h2 class="font-display text-base font-semibold text-white">Contatos</h2>
+            <ul class="mt-5 space-y-4">
+              <li class="flex items-start gap-3">
+                <svg class="mt-0.5 size-5 shrink-0 text-brand-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+                </svg>
+                <div>
+                  <span class="block text-sm text-white/50">WhatsApp</span>
+                  <a
+                    href="https://wa.me/5582988111314"
+                    data-wa="geral"
+                    target="_blank"
+                    rel="noopener"
+                    class="rounded text-white transition-colors hover:text-brand-400"
+                    >(82) 98811-1314<span class="sr-only"> (abre em nova aba)</span></a
+                  >
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="mt-0.5 size-5 shrink-0 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                <div>
+                  <span class="block text-sm text-white/50">Telefones</span>
+                  <a href="tel:+558230361333" class="rounded text-white transition-colors hover:text-brand-400">(82) 3036-1333</a>
+                  <span aria-hidden="true" class="text-white/40"> · </span>
+                  <a href="tel:+558221260020" class="rounded text-white transition-colors hover:text-brand-400">(82) 2126-0020</a>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <svg class="mt-0.5 size-5 shrink-0 text-brand-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 6v6l4 2" />
+                </svg>
+                <div>
+                  <span class="block text-sm text-white/50">Horário de atendimento</span>
+                  <p class="text-white">Segunda a sexta, 07h às 18h</p>
+                  <p class="text-white">Sábado, 07h às 12h</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Lojas -->
+          <div class="md:col-span-2 lg:col-span-5">
+            <h2 class="font-display text-base font-semibold text-white">Nossas lojas</h2>
+            <ul class="mt-5 grid gap-4 sm:grid-cols-2">
+              <li class="rounded-2xl bg-white/5 p-5 ring-1 ring-white/10">
+                <h3 class="font-display font-semibold text-white">Eletroluz — Farol</h3>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Av.%20Fernandes%20Lima%2C%20909%20-%20Farol%2C%20Macei%C3%B3%20-%20AL"
+                  target="_blank"
+                  rel="noopener"
+                  class="mt-2 inline-flex items-start gap-2 rounded leading-relaxed transition-colors hover:text-brand-400"
+                >
+                  <svg class="mt-1 size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Av. Fernandes Lima, 909 — Farol, Maceió — AL<span class="sr-only"> (ver no Google Maps, abre em nova aba)</span></span>
+                </a>
+              </li>
+              <li class="rounded-2xl bg-white/5 p-5 ring-1 ring-white/10">
+                <h3 class="font-display font-semibold text-white">Eletroluz — Jatiúca</h3>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Av.%20Dr.%20J%C3%BAlio%20Marques%20Luz%2C%201298%20-%20Jati%C3%BAca%2C%20Macei%C3%B3%20-%20AL%2C%2057035-700"
+                  target="_blank"
+                  rel="noopener"
+                  class="mt-2 inline-flex items-start gap-2 rounded leading-relaxed transition-colors hover:text-brand-400"
+                >
+                  <svg class="mt-1 size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span
+                    >Av. Dr. Júlio Marques Luz, 1298 — Jatiúca, Maceió — AL, CEP 57035-700<span class="sr-only">
+                      (ver no Google Maps, abre em nova aba)</span
+                    ></span
+                  >
+                </a>
+                <p class="mt-2 pl-6">
+                  Tel.:
+                  <a href="tel:+558221260020" class="rounded text-white transition-colors hover:text-brand-400">(82) 2126-0020</a>
+                </p>
+              </li>
+              <!-- TODO: endereço da loja de Arapiraca -->
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-14 border-t border-white/10 pt-8 text-sm text-white/50">
+          <p>© <span data-year>2026</span> Eletroluz. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
