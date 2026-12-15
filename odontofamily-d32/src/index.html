@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D32 Odonto Family | Odontologia para Toda a Família no Parque Shopping Maceió</title>
+    <meta
+      name="description"
+      content="Na D32 Odonto Family, cuidar do sorriso é cuidar de toda a família. Ortodontia, alinhadores invisíveis, estética dental e atendimento acolhedor no Parque Shopping Maceió."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="min-h-screen flex flex-col bg-white text-slate-900 antialiased selection:bg-cyan-accent selection:text-brand-950">
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+        <!-- Logomarca (Ícone + Nome) -->
+        <a
+          href="#"
+          class="group inline-flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 rounded-xl"
+          aria-label="D32 Odonto Family - Início"
+        >
+          <span class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-700 via-brand-600 to-cyan-accent flex items-center justify-center text-white shadow-md shadow-brand-600/25 group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3c-2.5 0-4.5 1-6 1.5C3.5 5.3 2.5 8 3 11c.5 3 2 5 2.5 8 .3 1.7 1.2 2.5 2.2 2.5 1.1 0 1.6-1.2 2.1-3 .4-1.5 1-2.5 2.2-2.5s1.8 1 2.2 2.5c.5 1.8 1 3 2.1 3 1 0 1.9-.8 2.2-2.5.5-3 2-5 2.5-8 .5-3-.5-5.7-3-6.5C16.5 4 14.5 3 12 3z" />
+              <path d="M9 10c1.5 1.3 4.5 1.3 6 0" />
+            </svg>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-xl tracking-tight text-brand-900 leading-none">
+              D32 <span class="text-brand-600">Odonto Family</span>
+            </span>
+            <span class="text-xs font-medium text-slate-500 tracking-wide mt-0.5">
+              Parque Shopping Maceió
+            </span>
+          </div>
+        </a>
+
+        <!-- Navegação Desktop -->
+        <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <a href="#servicos" class="hover:text-brand-600 transition-colors">Serviços</a>
+          <a href="#promocao" class="hover:text-brand-600 transition-colors">Operação Sorriso Novo</a>
+          <a href="#por-que-nos-escolher" class="hover:text-brand-600 transition-colors">Por que a D32?</a>
+          <a href="#localizacao" class="hover:text-brand-600 transition-colors">Localização</a>
+        </nav>
+
+        <!-- CTA Header [Levar para o WhatsApp] -->
+        <a
+          href="https://wa.me/558299991597?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20D32%20Odonto%20Family%20e%20gostaria%20de%20agendar%20um%20atendimento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2.5 bg-whatsapp hover:bg-whatsapp-hover text-white font-semibold text-sm px-5 py-3 rounded-full shadow-md shadow-whatsapp/25 hover:shadow-lg hover:shadow-whatsapp/30 hover:-translate-y-0.5 transition-all"
+        >
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.126.556 4.122 1.534 5.854l-1.534 5.61 5.756-1.51c1.693.927 3.635 1.456 5.702 1.456 6.627 0 12-5.373 12-12s-5.373-12-11.458-11.41z" />
+          </svg>
+          <span>Agendar pelo WhatsApp</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- HOME — HERO -->
+      <section class="relative overflow-hidden bg-hero-mesh text-white py-16 sm:py-20 lg:py-28">
+        <!-- Elementos decorativos sutis -->
+        <div class="pointer-events-none absolute -top-24 -left-24 w-96 h-96 rounded-full bg-cyan-accent/15 blur-3xl" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute -bottom-32 right-0 w-[30rem] h-[30rem] rounded-full bg-brand-500/20 blur-3xl" aria-hidden="true"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+            <!-- Coluna de Texto Hero -->
+            <div class="lg:col-span-7 space-y-6 sm:space-y-8">
+              <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 text-cyan-glow text-xs sm:text-sm font-semibold tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-cyan-accent animate-pulse" aria-hidden="true"></span>
+                <span>Odontologia Moderna no Parque Shopping Maceió</span>
+              </div>
+
+              <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight leading-[1.12] text-white">
+                Seu próximo sorriso começa com um cuidado que vai além da odontologia.
+              </h1>
+
+              <p class="text-base sm:text-lg lg:text-xl text-brand-100/90 leading-relaxed max-w-2xl">
+                Na D32 Odonto Family, cuidar do sorriso é cuidar de toda a família. Com atendimento odontológico em um ambiente acolhedor, tratamentos que unem estética, saúde e tecnologia, e uma localização privilegiada no Parque Shopping Maceió, transformar seu sorriso pode ser mais simples do que você imagina.
+              </p>
+
+              <div class="pt-2 flex flex-col sm:flex-row sm:items-center gap-4">
+                <a
+                  href="https://wa.me/558299991597?text=Ol%C3%A1!%20Quero%20cuidar%20do%20meu%20sorriso%20com%20a%20D32%20Odonto%20Family%20e%20agendar%20uma%20consulta."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-3 bg-cyan-accent hover:bg-cyan-glow text-brand-950 font-display font-extrabold text-sm sm:text-base tracking-wide px-8 py-4 rounded-full shadow-glow-cyan hover:-translate-y-0.5 transition-all"
+                >
+                  <span>QUERO CUIDAR DO MEU SORRISO</span>
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#servicos"
+                  class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full border border-white/25 hover:bg-white/10 text-white font-semibold text-sm sm:text-base transition-colors"
+                >
+                  <span>Explorar tratamentos</span>
+                </a>
+              </div>
+
+              <!-- Selos rápidos de confiança -->
+              <div class="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t border-white/15 text-sm text-brand-100">
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-cyan-accent shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <span>Parque Shopping Maceió • Piso L1</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-cyan-accent shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                  </span>
+                  <span>Atendimento para toda a família</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-cyan-accent shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                    </svg>
+                  </span>
+                  <span>Estética, saúde e tecnologia</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Coluna da Imagem Hero (Banner) -->
+            <div class="lg:col-span-5 relative">
+              <div class="relative rounded-3xl p-2.5 bg-white/10 backdrop-blur-md border border-white/20 shadow-2xl">
+                <div class="overflow-hidden rounded-2xl aspect-[4/3] sm:aspect-[3/2] lg:aspect-[4/4.3] relative">
+                  <img
+                    src="./assets/banner.jpg"
+                    alt="Dentista da D32 Odonto Family realizando atendimento odontológico cuidadoso e moderno"
+                    fetchpriority="high"
+                    width="5844"
+                    height="3896"
+                    class="w-full h-full object-cover object-center"
+                  >
+                  <div class="absolute inset-0 bg-gradient-to-t from-brand-950/60 via-transparent to-transparent" aria-hidden="true"></div>
+                </div>
+
+                <!-- Card flutuante de localização -->
+                <div class="mt-3 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-5 bg-white text-slate-900 rounded-2xl p-4 shadow-xl border border-slate-100 flex items-center gap-3.5 max-w-xs">
+                  <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0">
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-wider text-brand-600">Ambiente Acolhedor</p>
+                    <p class="text-sm font-bold text-slate-900 leading-snug">Entrada A • Piso L1 (ao lado do valet)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME — SERVIÇOS -->
+      <section id="servicos" class="py-20 sm:py-28 bg-slate-50/80 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Cabeçalho da Seção -->
+          <div class="max-w-3xl mx-auto text-center space-y-4">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
+              Nossas Especialidades
+            </span>
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-950 tracking-tight">
+              Um sorriso mais saudável. Mais confiança. Mais você.
+            </h2>
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+              Da prevenção à transformação estética, encontre soluções para cuidar da sua saúde bucal e conquistar o sorriso que sempre desejou.
+            </p>
+          </div>
+
+          <!-- Grid de Serviços (3 Cards) -->
+          <div class="mt-14 sm:mt-16 grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- SERVIÇO 1 — ORTODONTIA E ALINHADORES INVISÍVEIS -->
+            <article class="group bg-white rounded-3xl p-8 sm:p-9 border border-slate-200/80 shadow-soft-xl hover:border-brand-400 hover:-translate-y-1.5 transition-all flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-600 to-cyan-accent text-white flex items-center justify-center shadow-md shadow-brand-600/20 mb-6">
+                  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 10c0-4.4 3.6-8 8-8s8 3.6 8 8v4c0 4.4-3.6 8-8 8s-8-3.6-8-8v-4Z" />
+                    <path d="M4 12h16" />
+                    <path d="M8 9v6" />
+                    <path d="M12 9v6" />
+                    <path d="M16 9v6" />
+                  </svg>
+                </div>
+                <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-2">
+                  Ortodontia e Alinhadores Invisíveis
+                </p>
+                <h3 class="text-2xl font-extrabold text-brand-950 leading-snug mb-4">
+                  Alinhe seu sorriso sem comprometer sua rotina.
+                </h3>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                  Conquiste dentes mais alinhados com soluções ortodônticas pensadas para o seu estilo de vida. Com opções como os alinhadores invisíveis, você pode transformar seu sorriso com mais discrição, conforto e liberdade para viver seus momentos.
+                </p>
+              </div>
+
+              <a
+                href="https://wa.me/558299991597?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20Ortodontia%20e%20Alinhadores%20Invis%C3%ADveis%20na%20D32%20Odonto%20Family."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between gap-3 w-full px-5 py-4 rounded-2xl bg-brand-50 group-hover:bg-brand-600 text-brand-800 group-hover:text-white font-bold text-sm transition-colors"
+              >
+                <span>Descubra o sorriso que você pode conquistar</span>
+                <svg class="w-5 h-5 shrink-0 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+
+            <!-- SERVIÇO 2 — ESTÉTICA DENTAL -->
+            <article class="group bg-white rounded-3xl p-8 sm:p-9 border border-slate-200/80 shadow-soft-xl hover:border-brand-400 hover:-translate-y-1.5 transition-all flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-600 to-cyan-accent text-white flex items-center justify-center shadow-md shadow-brand-600/20 mb-6">
+                  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+                    <path d="M5 3v4" />
+                    <path d="M19 17v4" />
+                    <path d="M3 5h4" />
+                    <path d="M17 19h4" />
+                  </svg>
+                </div>
+                <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-2">
+                  Estética Dental
+                </p>
+                <h3 class="text-2xl font-extrabold text-brand-950 leading-snug mb-4">
+                  Seu sorriso merece ser protagonista.
+                </h3>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                  Pequenos detalhes podem fazer uma grande diferença na maneira como você se vê e se sente. Conheça os tratamentos estéticos odontológicos que valorizam a harmonia do seu sorriso e ajudam você a recuperar a confiança para sorrir em qualquer ocasião.
+                </p>
+              </div>
+
+              <a
+                href="https://wa.me/558299991597?text=Ol%C3%A1!%20Quero%20transformar%20meu%20sorriso%20e%20conhecer%20os%20tratamentos%20de%20Est%C3%A9tica%20Dental%20da%20D32."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between gap-3 w-full px-5 py-4 rounded-2xl bg-brand-50 group-hover:bg-brand-600 text-brand-800 group-hover:text-white font-bold text-sm transition-colors"
+              >
+                <span>Quero transformar meu sorriso</span>
+                <svg class="w-5 h-5 shrink-0 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+
+            <!-- SERVIÇO 3 — ODONTOLOGIA PARA TODA A FAMÍLIA -->
+            <article class="group bg-white rounded-3xl p-8 sm:p-9 border border-slate-200/80 shadow-soft-xl hover:border-brand-400 hover:-translate-y-1.5 transition-all flex flex-col justify-between">
+              <div>
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-600 to-cyan-accent text-white flex items-center justify-center shadow-md shadow-brand-600/20 mb-6">
+                  <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  </svg>
+                </div>
+                <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-2">
+                  Odontologia para Toda a Família
+                </p>
+                <h3 class="text-2xl font-extrabold text-brand-950 leading-snug mb-4">
+                  Cuidado de verdade em todas as fases da vida.
+                </h3>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                  Uma família, diferentes necessidades e um só lugar para cuidar de todos. A D32 Odonto Family oferece atendimento odontológico para diferentes fases da vida, com cuidado individualizado, atenção e uma experiência pensada para você se sentir à vontade desde a primeira consulta.
+                </p>
+              </div>
+
+              <a
+                href="https://wa.me/558299991597?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20tratamentos%20da%20D32%20Odonto%20Family%20para%20toda%20a%20fam%C3%ADlia."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-between gap-3 w-full px-5 py-4 rounded-2xl bg-brand-50 group-hover:bg-brand-600 text-brand-800 group-hover:text-white font-bold text-sm transition-colors"
+              >
+                <span>Conheça nossos tratamentos</span>
+                <svg class="w-5 h-5 shrink-0 transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME — PROMOÇÃO (Duas colunas com imagem promocao.jpg) -->
+      <section id="promocao" class="py-20 sm:py-28 bg-promo-mesh text-white relative overflow-hidden scroll-mt-20">
+        <div class="pointer-events-none absolute top-0 right-1/4 w-96 h-96 rounded-full bg-cyan-accent/15 blur-3xl" aria-hidden="true"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <!-- Coluna 1: Conteúdo da Promoção -->
+            <div class="space-y-6">
+              <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-accent/20 border border-cyan-accent/40 text-cyan-glow text-xs font-bold uppercase tracking-wider">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+                <span>Oportunidade Especial D32</span>
+              </div>
+
+              <h2 class="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold leading-[1.15] tracking-tight text-white">
+                Operação: Sorriso Novo — sua próxima transformação pode começar agora!
+              </h2>
+
+              <div class="space-y-4 text-base sm:text-lg text-brand-100/95 leading-relaxed">
+                <p>
+                  Você já pensou em como um sorriso mais saudável e bonito pode mudar a maneira como você se sente, se apresenta e vive seus momentos?
+                </p>
+                <p>
+                  A D32 Odonto Family preparou uma oportunidade especial para quem está adiando o cuidado com o sorriso: <strong class="text-white font-bold underline decoration-cyan-accent/70 decoration-2 underline-offset-4">uma avaliação inicial para conhecer suas necessidades e descobrir quais tratamentos podem ajudar você a alcançar seus objetivos.</strong>
+                </p>
+                <p>
+                  Seja para alinhar os dentes, melhorar a estética do sorriso ou simplesmente colocar a saúde bucal em dia, esse pode ser o momento de dar o primeiro passo.
+                </p>
+                <p class="text-xl font-display font-bold text-cyan-glow pt-1">
+                  Seu sorriso não precisa ficar para depois.
+                </p>
+              </div>
+
+              <div class="pt-3">
+                <a
+                  href="https://wa.me/558299991597?text=Ol%C3%A1!%20Quero%20participar%20da%20promo%C3%A7%C3%A3o%20Opera%C3%A7%C3%A3o:%20Sorriso%20Novo%20e%20agendar%20minha%20avalia%C3%A7%C3%A3o%20inicial%20na%20D32%20Odonto%20Family."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-3 bg-cyan-accent hover:bg-cyan-glow text-brand-950 font-display font-extrabold text-sm sm:text-base tracking-wide px-8 py-4 rounded-full shadow-glow-cyan hover:-translate-y-0.5 transition-all"
+                >
+                  <span>QUERO PARTICIPAR DA PROMOÇÃO</span>
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+
+              <p class="text-xs text-brand-100/70 italic leading-relaxed pt-2">
+                Campanha promocional sugerida para aprovação da clínica. Condições, benefícios e disponibilidade deverão ser definidos pela D32 Odonto Family.
+              </p>
+            </div>
+
+            <!-- Coluna 2: Imagem promocao.jpg -->
+            <div class="relative mx-auto w-full max-w-lg lg:max-w-none">
+              <div class="relative rounded-3xl p-3 bg-white/10 backdrop-blur-md border border-white/20 shadow-2xl">
+                <div class="overflow-hidden rounded-2xl aspect-square">
+                  <img
+                    src="./assets/promocao.jpg"
+                    alt="Não deixe a saúde bucal em segundo plano - Agende sua consulta hoje mesmo na D32 Odonto Family"
+                    loading="lazy"
+                    width="1080"
+                    height="1080"
+                    class="w-full h-full object-cover hover:scale-103 transition-transform duration-500"
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME — POR QUE NOS ESCOLHER? (Cabeçalho centralizado + Duas colunas com imagem e bullet points) -->
+      <section id="por-que-nos-escolher" class="py-20 sm:py-28 bg-white scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Cabeçalho Centralizado: Label, Headline e Subheadline -->
+          <div class="max-w-3xl mx-auto text-center space-y-4 mb-14 sm:mb-16">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-100 text-brand-700 text-xs font-bold uppercase tracking-wider">
+              Por que nos escolher?
+            </span>
+
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-950 leading-[1.15] tracking-tight">
+              Mais do que cuidar de dentes, cuidamos de pessoas.
+            </h2>
+
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+              Na D32 Odonto Family, cada sorriso tem sua história, suas necessidades e seus objetivos. Nosso compromisso é oferecer uma experiência de cuidado que combina atenção, praticidade e soluções odontológicas para você e sua família.
+            </p>
+          </div>
+
+          <!-- Grid em 2 Colunas: Imagem ao lado dos Bullet Points -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+            <!-- Coluna 1: Imagem porque-nos-escolher.jpg -->
+            <div class="order-2 lg:order-1 relative mx-auto w-full max-w-md lg:max-w-lg">
+              <div class="relative rounded-3xl p-3 bg-gradient-to-br from-brand-100 via-brand-50 to-cyan-accent/20 border border-brand-100 shadow-soft-xl">
+                <div class="overflow-hidden rounded-2xl aspect-square">
+                  <img
+                    src="./assets/porque-nos-escolher.jpg"
+                    alt="Por que é importante visitar o dentista regularmente - Agende uma consulta na D32 Odonto Family"
+                    loading="lazy"
+                    width="1080"
+                    height="1080"
+                    class="w-full h-full object-cover hover:scale-103 transition-transform duration-500"
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Coluna 2: Lista de 4 Diferenciais (Bullet Points) -->
+            <div class="order-1 lg:order-2">
+              <ul class="space-y-4 sm:space-y-5">
+                <li class="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-brand-400 hover:bg-brand-50/40 transition-colors">
+                  <span class="w-11 h-11 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="text-base sm:text-lg font-bold text-brand-950">
+                      Cuidado para toda a família:
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-0.5">
+                      diferentes especialidades e necessidades odontológicas em um ambiente pensado para acolher.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-brand-400 hover:bg-brand-50/40 transition-colors">
+                  <span class="w-11 h-11 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 2v4" />
+                      <path d="m16.2 7.8 2.9-2.9" />
+                      <path d="M18 12h4" />
+                      <path d="m16.2 16.2 2.9 2.9" />
+                      <path d="M12 18v4" />
+                      <path d="m4.9 19.1 2.9-2.9" />
+                      <path d="M2 12h4" />
+                      <path d="m4.9 4.9 2.9 2.9" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="text-base sm:text-lg font-bold text-brand-950">
+                      Tecnologia e modernidade:
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-0.5">
+                      soluções como alinhadores invisíveis e tratamentos que acompanham a evolução da odontologia.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-brand-400 hover:bg-brand-50/40 transition-colors">
+                  <span class="w-11 h-11 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="text-base sm:text-lg font-bold text-brand-950">
+                      Localização privilegiada:
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-0.5">
+                      estamos no Parque Shopping Maceió, com acesso fácil para encaixar o cuidado com o sorriso na sua rotina.
+                    </p>
+                  </div>
+                </li>
+
+                <li class="flex items-start gap-4 p-5 sm:p-6 rounded-2xl bg-slate-50 border border-slate-200/70 hover:border-brand-400 hover:bg-brand-50/40 transition-colors">
+                  <span class="w-11 h-11 rounded-xl bg-brand-600 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-sm">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2v5Z" />
+                      <path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1" />
+                    </svg>
+                  </span>
+                  <div>
+                    <h3 class="text-base sm:text-lg font-bold text-brand-950">
+                      Atendimento próximo e personalizado:
+                    </h3>
+                    <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-0.5">
+                      acreditamos que cada paciente merece ser ouvido, orientado e tratado de acordo com suas necessidades.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOME — CTA FINAL -->
+      <section class="py-16 sm:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="relative rounded-3xl overflow-hidden bg-hero-mesh text-white px-6 py-14 sm:px-12 sm:py-20 lg:px-20 text-center shadow-2xl">
+            <div class="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full bg-cyan-accent/20 blur-3xl" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-brand-500/25 blur-3xl" aria-hidden="true"></div>
+
+            <div class="relative max-w-3xl mx-auto space-y-6">
+              <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-cyan-glow text-xs font-bold uppercase tracking-wider">
+                Agende sua Visita
+              </span>
+
+              <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-white">
+                Está na hora de dar ao seu sorriso a atenção que ele merece.
+              </h2>
+
+              <p class="text-base sm:text-lg lg:text-xl text-brand-100/90 leading-relaxed">
+                Agende seu atendimento na D32 Odonto Family e descubra como podemos ajudar você a cuidar da sua saúde bucal e conquistar mais confiança para sorrir. Seu próximo passo pode começar com uma simples conversa.
+              </p>
+
+              <!-- Botões CTA Final -->
+              <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <!-- BOTÃO 1 — WHATSAPP -->
+                <a
+                  href="https://wa.me/558299991597?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20meu%20atendimento%20na%20D32%20Odonto%20Family."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-whatsapp hover:bg-whatsapp-hover text-white font-display font-extrabold text-sm sm:text-base tracking-wide px-8 py-4 rounded-full shadow-lg shadow-whatsapp/30 hover:-translate-y-0.5 transition-all"
+                >
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.126.556 4.122 1.534 5.854l-1.534 5.61 5.756-1.51c1.693.927 3.635 1.456 5.702 1.456 6.627 0 12-5.373 12-12s-5.373-12-11.458-11.41z" />
+                  </svg>
+                  <span>AGENDAR PELO WHATSAPP</span>
+                </a>
+
+                <!-- BOTÃO 2 — CONTATO -->
+                <a
+                  href="#localizacao"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-white hover:bg-brand-50 text-brand-900 font-display font-extrabold text-sm sm:text-base tracking-wide px-8 py-4 rounded-full shadow-md hover:-translate-y-0.5 transition-all"
+                >
+                  <span>QUERO CONHECER A D32</span>
+                  <svg class="w-5 h-5 shrink-0 text-brand-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO DE LOCALIZAÇÃO & CONTATO -->
+      <section id="localizacao" class="py-16 sm:py-20 bg-white border-t border-slate-100 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Endereço -->
+            <div class="p-7 rounded-3xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between gap-4">
+              <div class="space-y-3">
+                <span class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-700 flex items-center justify-center">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <h3 class="text-xl font-extrabold text-brand-950">Onde Estamos</h3>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                  <strong>Parque Shopping Maceió</strong> (Bairro Cruz das Almas), Entrada A, Piso L1 (ao lado do valet / Loja LUC 1080A).
+                </p>
+              </div>
+              <a
+                href="https://www.maceioparqueshopping.com.br/lojas/odonto-d32/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-sm font-bold text-brand-600 hover:text-brand-800 transition-colors"
+              >
+                <span>Ver loja no Parque Shopping Maceió</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="p-7 rounded-3xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between gap-4">
+              <div class="space-y-3">
+                <span class="w-12 h-12 rounded-2xl bg-emerald-100 text-whatsapp flex items-center justify-center">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.126.556 4.122 1.534 5.854l-1.534 5.61 5.756-1.51c1.693.927 3.635 1.456 5.702 1.456 6.627 0 12-5.373 12-12s-5.373-12-11.458-11.41z" />
+                  </svg>
+                </span>
+                <h3 class="text-xl font-extrabold text-brand-950">Atendimento via WhatsApp</h3>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                  Fale diretamente com nossa equipe para tirar dúvidas e agendar sua consulta com praticidade.
+                </p>
+              </div>
+              <a
+                href="https://wa.me/558299991597?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20a%20D32%20Odonto%20Family%20e%20agendar%20uma%20visita."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-sm font-bold text-whatsapp hover:text-whatsapp-hover transition-colors"
+              >
+                <span>(82) 9999-1597 — Iniciar conversa</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+
+            <!-- Instagram -->
+            <div class="p-7 rounded-3xl bg-slate-50 border border-slate-200/80 flex flex-col justify-between gap-4">
+              <div class="space-y-3">
+                <span class="w-12 h-12 rounded-2xl bg-pink-100 text-pink-600 flex items-center justify-center">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                </span>
+                <h3 class="text-xl font-extrabold text-brand-950">Siga no Instagram</h3>
+                <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                  Acompanhe nosso dia a dia, dicas de saúde bucal e transformações de sorrisos em nosso perfil oficial.
+                </p>
+              </div>
+              <a
+                href="https://www.instagram.com/d32.odontofamily/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-sm font-bold text-pink-600 hover:text-pink-700 transition-colors"
+              >
+                <span>@d32.odontofamily</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M7 17 17 7" />
+                  <path d="M7 7h10v10" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (Rodapé) -->
+    <footer class="bg-brand-950 text-brand-100/85 pt-16 pb-12 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+          <!-- Logomarca com texto de apoio -->
+          <div class="md:col-span-5 space-y-4">
+            <a href="#" class="inline-flex items-center gap-3">
+              <span class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-600 to-cyan-accent flex items-center justify-center text-white shadow-md">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3c-2.5 0-4.5 1-6 1.5C3.5 5.3 2.5 8 3 11c.5 3 2 5 2.5 8 .3 1.7 1.2 2.5 2.2 2.5 1.1 0 1.6-1.2 2.1-3 .4-1.5 1-2.5 2.2-2.5s1.8 1 2.2 2.5c.5 1.8 1 3 2.1 3 1 0 1.9-.8 2.2-2.5.5-3 2-5 2.5-8 .5-3-.5-5.7-3-6.5C16.5 4 14.5 3 12 3z" />
+                  <path d="M9 10c1.5 1.3 4.5 1.3 6 0" />
+                </svg>
+              </span>
+              <span class="font-display font-extrabold text-2xl tracking-tight text-white">
+                D32 <span class="text-cyan-accent">Odonto Family</span>
+              </span>
+            </a>
+            <p class="text-sm sm:text-base text-brand-100/80 leading-relaxed max-w-md">
+              Cuidar do sorriso é cuidar de toda a família. Atendimento odontológico acolhedor, unindo estética, saúde e tecnologia no Parque Shopping Maceió.
+            </p>
+            <p class="text-xs text-brand-100/60 pt-1">
+              Responsável Técnico: Dr(a). [Nome] — CRO-AL [0000] / EPAO [0000]
+            </p>
+          </div>
+
+          <!-- Contatos -->
+          <div class="md:col-span-3 space-y-3">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-cyan-accent">Contatos</h3>
+            <ul class="space-y-2.5 text-sm">
+              <li>
+                <a
+                  href="https://wa.me/558299991597?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20D32%20Odonto%20Family%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 hover:text-white transition-colors"
+                >
+                  <span class="font-semibold text-white">WhatsApp:</span>
+                  <span>82 9999-1597</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/d32.odontofamily/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 hover:text-white transition-colors"
+                >
+                  <span class="font-semibold text-white">Instagram:</span>
+                  <span>@d32.odontofamily</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Endereço -->
+          <div class="md:col-span-4 space-y-3">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-cyan-accent">Endereço</h3>
+            <p class="text-sm leading-relaxed text-brand-100/85">
+              <a
+                href="https://www.maceioparqueshopping.com.br/lojas/odonto-d32/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-white font-semibold underline decoration-cyan-accent/60 hover:decoration-cyan-accent"
+              >Parque Shopping Maceió</a>
+              (Bairro Cruz das Almas), Entrada A, Piso L1 (ao lado do valet / Loja LUC 1080A).
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-100/60">
+          <p>© 2026 D32 Odonto Family. Todos os direitos reservados.</p>
+          <div class="flex items-center gap-6">
+            <a href="#servicos" class="hover:text-white transition-colors">Serviços</a>
+            <a href="#promocao" class="hover:text-white transition-colors">Promoção</a>
+            <a href="#por-que-nos-escolher" class="hover:text-white transition-colors">Diferenciais</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a
+      href="https://wa.me/558299991597?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20D32%20Odonto%20Family%20e%20gostaria%20de%20agendar%20uma%20consulta."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Conversar pelo WhatsApp com a D32 Odonto Family"
+      class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-whatsapp hover:bg-whatsapp-hover text-white flex items-center justify-center shadow-xl shadow-whatsapp/35 hover:scale-105 transition-all"
+    >
+      <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.126.556 4.122 1.534 5.854l-1.534 5.61 5.756-1.51c1.693.927 3.635 1.456 5.702 1.456 6.627 0 12-5.373 12-12s-5.373-12-11.458-11.41z" />
+      </svg>
+    </a>
+  </body>
+</html>
