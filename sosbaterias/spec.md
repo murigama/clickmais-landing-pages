@@ -2,7 +2,7 @@
 
 ## Visão Geral
 
-- **Nome do Projeto: Baterias Ipioca**
+- **Nome do Projeto: SOS Baterias Maceió**
 - **Segmento: Loja de Baterias**
 - **Objetivo:** Segurança e agilidade
 - **Site de referência:** [DISKGUINCHO24HORASMACEIO.COM.BR](https://diskguincho24horasmaceio.com.br)
@@ -11,11 +11,11 @@
 
 ## Contatos
 
-- **WhatsApp:** 82993346981
+- **WhatsApp:** 82987136755
 - **Endereço:**
 - **Link do maps**
 - **Telefones:**
-  - (82) - 82993346981
+  - (82) - 82987136755
 - **Horários de atendimento:**  8:00 às 00:00
 
 ---
@@ -37,7 +37,7 @@
           <svg xmlns:xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" class="h-6 text-neutral-950 w-6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 7h12m0 0-4-4m4 4-4 4m0 6H4m0 0 4 4m-4-4 4-4"></path></svg>
         </div>
         <span class="font-bold font-display group-hover:text-amber-400 md:text-xl text-lg text-white tracking-tight transition-colors">
-          Baterias Ipioca
+          SOS Baterias Maceió
         </span>
       </a>```
 - CTA [Levar para o WhatsApp]
@@ -81,13 +81,13 @@ Encontre baterias automotivas de qualidade, com variedade de opções, atendimen
 
 ## Título da seção
 
-**Baterias Ipioca: confiança para manter seu veículo em movimento**
+**SOS Baterias Maceió: confiança para manter seu veículo em movimento**
 
-A Baterias Ipioca é especializada em baterias automotivas, oferecendo produtos de qualidade e soluções para diferentes tipos de veículos. Trabalhamos com variedade, preço competitivo e atendimento especializado para ajudar você a encontrar a bateria ideal para sua necessidade. Seja para uso pessoal, trabalho ou frota empresarial, nossa equipe está pronta para oferecer um atendimento rápido, seguro e eficiente.
+A SOS Baterias Maceió é especializada em baterias automotivas, oferecendo produtos de qualidade e soluções para diferentes tipos de veículos. Trabalhamos com variedade, preço competitivo e atendimento especializado para ajudar você a encontrar a bateria ideal para sua necessidade. Seja para uso pessoal, trabalho ou frota empresarial, nossa equipe está pronta para oferecer um atendimento rápido, seguro e eficiente.
 
 ## CTA
 
-**Conheça a Baterias Ipioca**
+**Conheça a SOS Baterias Maceió**
 
 # HOME — Por que nos escolher
 
@@ -110,7 +110,7 @@ A Baterias Ipioca é especializada em baterias automotivas, oferecendo produtos 
 
 ## Subheadline
 
-Conte com a Baterias Ipioca para encontrar a bateria ideal, com atendimento especializado, preço competitivo e toda a agilidade que você precisa.
+Conte com a SOS Baterias Maceió para encontrar a bateria ideal, com atendimento especializado, preço competitivo e toda a agilidade que você precisa.
 
 ## Botão WhatsApp
 

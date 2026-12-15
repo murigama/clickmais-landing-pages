@@ -18,6 +18,9 @@ importers:
       parcel:
         specifier: ^2.14.0
         version: 2.16.4(@swc/helpers@0.5.20)
+      postcss:
+        specifier: ^8.5.8
+        version: 8.5.8
 
 packages:
 
