@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  /* Core Brand Palette — Farmácia do Trabalhador Vila Rica */
+  --color-vila-red: #C8102E;
+  --color-vila-red-dark: #8E081D;
+  --color-vila-red-deeper: #640413;
+  --color-vila-gold: #F5B700;
+  --color-vila-gold-light: #FFF3C4;
+  --color-vila-navy: #0A2240;
+  --color-surface-warm: #FAF6F3;
+  --color-surface-tint: #F4ECE8;
+  --color-whatsapp: #1FAF54;
+  --color-whatsapp-dark: #158C40;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-vila-navy);
+    background-color: var(--color-surface-warm);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-vila-gold);
+    outline-offset: 3px;
+  }
+}
+
+/* Architectural Pharmacy Cross Pattern */
+.bg-pharmacy-pattern {
+  background-color: var(--color-vila-red);
+  background-image:
+    radial-gradient(circle at 85% 20%, rgba(245, 183, 0, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 12% 85%, rgba(100, 4, 19, 0.65) 0%, transparent 55%),
+    linear-gradient(135deg, var(--color-vila-red) 0%, var(--color-vila-red-dark) 65%, var(--color-vila-red-deeper) 100%);
+}
+
+.pharmacy-cross-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+/* Retail Price Tag Stamp */
+.price-seal {
+  background: linear-gradient(135deg, #FFD000 0%, #F5B700 100%);
+  color: var(--color-vila-red-deeper);
+  box-shadow: 0 6px 20px -4px rgba(200, 16, 46, 0.28);
+}
+
+/* Native Modal Lightbox */
+dialog::backdrop {
+  background-color: rgba(10, 34, 64, 0.82);
+  backdrop-filter: blur(6px);
+}
